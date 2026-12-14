@@ -1,0 +1,18 @@
+# Local credentials
+.env
+.env.*
+
+# Allow safe configuration template
+!.env.example
+
+# Python virtual environment
+.venv/
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Local application logs
+*.log
+
+.flask_session/
