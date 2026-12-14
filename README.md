@@ -10,7 +10,7 @@ Northstar Finance is a fictional financial-services organization that needs to c
 
 To validate this requirement, I **built a custom Python Flask Finance Portal**, integrated it with Microsoft Entra ID for authentication, and implemented an authorization check against Microsoft Graph. I also simulated identity lifecycle changes and examined Entra audit evidence for provisioning and access assignments.
 
-> **Scope:** This is a local, educational lab using simulated employees and a demonstration dashboard—not a production banking application, automated HR-driven JML system, or hosted service.
+> **Scope:** This is a local, educational lab using simulated employees and a demonstration dashboard not a production banking application, automated HR-driven JML system, or hosted service.
 
 ## What I implemented
 
